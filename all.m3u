@@ -4,5 +4,13 @@ https://n-121-6.il.cdn-redge.media/
 ==============================SPORT==============================
 #EXTINF:-1 group-title="FreeTV",Sport 5
 https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="FreeTV",Sport 5 Plus
-
+#EXTINF:-1 group-title="FreeTV",Sport 5 Stars
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FreeTV",Sport 5 Max
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FreeTV",Sport 5 4K
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FreeTV",One 1
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="FreeTV",One 2
+https://d1zqtf09wb8nt5.cloudfront.net/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8
